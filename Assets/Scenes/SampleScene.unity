@@ -517,6 +517,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1a5aab5041d7e024aaba985ba3b92467, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  yValue: -0.001
 --- !u!65 &829536387
 BoxCollider:
   m_ObjectHideFlags: 0
